@@ -1,1 +1,1 @@
-### ## # Welcome to the D365FO-Integration wiki!
+Welcome to the D365FO-Integration wiki!
