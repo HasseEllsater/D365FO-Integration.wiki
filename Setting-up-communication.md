@@ -1,0 +1,3 @@
+Click the cog wheel in the left corner at the bottom of the main page.
+
+
