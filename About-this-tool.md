@@ -2,5 +2,4 @@ The purpose of this tool was to give our app consultants and developers a quick 
 
 The UI is written in WPF, using the MahApps toolkit, https://mahapps.com/, it is also using code from punker76 to create a singlepage app with a hamburger menu, https://github.com/punker76/code-samples.
 
-Validation of data going out or coming in is also possible to validate against schema.
-
+Schema validation is also possible to perform on the call or the response.
