@@ -1,4 +1,4 @@
-# Setup Endpoint
+Setup Endpoint
 Click the Endpoint icon (2)
 
 [[images/1. SetupEndpoints.png]]
