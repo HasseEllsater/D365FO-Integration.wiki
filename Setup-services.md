@@ -8,15 +8,16 @@ Click the service icon (3)
 3. Enter the name of the method in the service
 4. Select parameter handling.
 
-a. No parameters 
-b. JSON File
-c. Set parameter (parameters defined here or when executing the test)
+* a. No parameters 
+* b. JSON File
+* c. Set parameter (parameters defined here or when executing the test)
 
 5. If you select ‘Set parameter’ click the parameter icon and add parameters and value (optional)
 6. If you wish to validate against a schema, pick the correct schema
-a. Add schemas to the folder for schemas shown in the settings page
 
-7. Select how to use the schema
+* a. Add schemas to the folder for schemas shown in the settings page
+
+7. Select how to use the schema, validate the response or your input before calling
 8. Click the add button to add the service
 
 [[images/2.SetupServices.png]]
